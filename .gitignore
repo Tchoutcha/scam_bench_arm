@@ -1,0 +1,12 @@
+*.o
+*.a
+pingpong
+bench_cache
+bench_nocache
+cache_bench
+cache_pin
+cache_linux
+cache_scheduler
+__pycache__/
+results_*/
+*.log
