@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{GAPBS BFS (kron14, 4 threads, 3 CPU stressors): \solname{} and the best static placements. Mean is the
+average time per trial; p99 is the 99th percentile of the trial times of a run (8\,000 trials per run); both are
+given as mean $\pm$ standard deviation over runs. Stressor CPU is the total CPU time received by the three stressors,
+in cores. Each configuration is compared with interleaved \solname{} runs. $^{*}$: significant difference with
+\solname{} (Welch test on log values, Holm correction, $p<0.05$).}
+\label{tab:oracle}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Configuration & Mean (ms) & p99 (ms) & Mean vs.\ fair oracle & Mean vs.\ \solname{} & p99 vs.\ \solname{} & Stressor CPU (cores) \\
+\midrule
+Best fair placement & 0.361 $\pm$ 0.005 & 1.664 $\pm$ 0.028 & +0.0\% & -36.7\%$^{*}$ & -36.6\%$^{*}$ & 2.70 \\
+Second-best fair placement & 0.538 $\pm$ 0.009 & 2.479 $\pm$ 0.092 & +49.1\% & -5.6\%$^{*}$ & -5.6\%$^{*}$ & 2.70 \\
+\solname{} & 0.570 $\pm$ 0.007 & 2.625 $\pm$ 0.046 & +57.9\% & +0.0\% & +0.0\% & 2.70 \\
+Linux (nopin) & 0.588 $\pm$ 0.013 & 2.703 $\pm$ 0.050 & +62.9\% & +3.2\%$^{*}$ & +3.0\%$^{*}$ & 2.70 \\
+pin & 1.122 $\pm$ 0.025 & 5.119 $\pm$ 0.155 & +210.9\% & +96.9\%$^{*}$ & +95.0\%$^{*}$ & 2.70 \\
+\bottomrule
+\end{tabular}
+\end{table*}

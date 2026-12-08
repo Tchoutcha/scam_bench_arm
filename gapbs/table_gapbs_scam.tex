@@ -1,0 +1,43 @@
+\begin{table}[t]
+\centering
+\small
+\caption{GAPBS average time per trial (ms) on a Raspberry Pi~5 (4 Cortex-A76 cores) across graph sizes, thread counts, and background loads (CPU stressors). For each, we report results for nopin, pin, and SCAM. Mean of 10 interleaved runs.}
+\label{tab:gapbs-arm}
+\begin{tabular}{rrr rrr rrr}
+\toprule
+ & & & \multicolumn{3}{c}{BFS} & \multicolumn{3}{c}{PR} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Graph & Threads & Stressors & nopin & pin & SCAM & nopin & pin & SCAM \\
+\midrule
+\multirow{4}{*}{kron14} & \multirow{4}{*}{4} & 0 & 0.202 & 0.201 & 0.202 & 5.941 & 5.937 & 5.940 \\
+ &  & 1 & 0.298 & 0.647 & 0.298 & 5.994 & 12.7 & 5.989 \\
+ &  & 2 & 0.347 & 1.244 & 0.346 & 6.045 & 13.3 & 6.069 \\
+ &  & 3 & 0.569 & 1.122 & 0.545 & 6.275 & 11.4 & 6.111 \\
+\midrule
+\multirow{4}{*}{kron14} & \multirow{4}{*}{8} & 0 & 0.335 & 0.298 & 0.304 & 6.103 & 6.075 & 6.124 \\
+ &  & 1 & 0.401 & 2.793 & 0.400 & 6.167 & 9.981 & 6.173 \\
+ &  & 2 & 0.514 & 7.245 & 0.510 & 6.260 & 16.3 & 6.268 \\
+ &  & 3 & 0.772 & 6.674 & 0.746 & 6.638 & 15.8 & 6.416 \\
+\midrule
+\multirow{4}{*}{kron16} & \multirow{4}{*}{4} & 0 & 0.819 & 0.820 & 0.815 & 10.4 & 10.5 & 10.5 \\
+ &  & 1 & 1.061 & 2.496 & 1.063 & 15.8 & 28.0 & 16.2 \\
+ &  & 2 & 1.256 & 3.852 & 1.243 & 15.5 & 36.8 & 15.4 \\
+ &  & 3 & 2.110 & 4.010 & 2.086 & 25.5 & 38.5 & 25.8 \\
+\midrule
+\multirow{4}{*}{kron16} & \multirow{4}{*}{8} & 0 & 0.989 & 0.980 & 0.983 & 12.4 & 11.8 & 12.2 \\
+ &  & 1 & 1.195 & 4.360 & 1.194 & 17.1 & 30.0 & 16.8 \\
+ &  & 2 & 1.538 & 7.817 & 1.501 & 17.2 & 37.7 & 17.3 \\
+ &  & 3 & 2.366 & 7.701 & 2.294 & 25.4 & 39.5 & 25.9 \\
+\midrule
+\multirow{4}{*}{kron18} & \multirow{4}{*}{4} & 0 & 4.118 & 4.125 & 4.097 & 38.5 & 38.2 & 38.4 \\
+ &  & 1 & 4.685 & 11.7 & 4.681 & 56.9 & 62.6 & 58.0 \\
+ &  & 2 & 5.380 & 16.6 & 5.314 & 73.3 & 68.2 & 72.2 \\
+ &  & 3 & 8.897 & 16.7 & 8.721 & 111.6 & 74.7 & 129.0 \\
+\midrule
+\multirow{4}{*}{kron18} & \multirow{4}{*}{8} & 0 & 4.477 & 4.435 & 4.432 & 48.8 & 48.8 & 50.2 \\
+ &  & 1 & 4.915 & 12.2 & 4.844 & 59.9 & 69.1 & 62.5 \\
+ &  & 2 & 6.083 & 16.4 & 5.837 & 75.4 & 80.1 & 76.6 \\
+ &  & 3 & 9.305 & 16.9 & 9.117 & 105.2 & 86.1 & 128.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
